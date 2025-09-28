@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learn More About HTML</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      color: #333;
+      line-height: 1.6;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      scroll-behavior: smooth; /* smooth scrolling */
+    }
+
+    /* Navigation */
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 12px 20px;
+      background: #3498db; /* light blue navbar */
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 8px 12px;
+      border-radius: 5px;
+      transition: background 0.3s;
+    }
+
+    nav a:hover {
+      background: #2980b9; /* darker blue on hover */
+    }
+
+    nav a.active {
+      background: #e67e22; /* orange for active page */
+    }
+
+    .container {
+      padding: 40px;
+      max-width: 900px;
+      margin: auto;
+      flex: 1;
+    }
+
+    h1, h2, h3, h4 {
+      color: #e67e22; /* orange headings */
+    }
+
+    ol, ul {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      margin-bottom: 20px;
+    }
+
+    li {
+      margin-bottom: 10px;
+      padding: 6px;
+    }
+
+    code {
+      display: block;
+      background: #f9f9f9;
+      border: 1px solid #ddd;
+      padding: 10px;
+      margin: 15px 0;
+      border-radius: 5px;
+      font-family: Consolas, monospace;
+    }
+
+    .back-home {
+      margin-top: 30px;
+    }
+
+    footer {
+      background: #3498db; /* light blue footer */
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: auto;
+    }
+
+    a {
+      color: #3498db; /* light blue links */
+    }
+
+    a:hover {
+      color: #e67e22;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="second.html" class="active">Learn HTML</a>
+    <a href="about.html">About Me</a>
+    <a href="index.html#contact">Contact</a> <!-- Always goes to contact section on home -->
+  </nav>
+
+  <div class="container">
+    <h1>Learn More About HTML</h1>
+
+    <p>
+      HTML stands for <strong>HyperText Markup Language</strong> and is the standard markup language for creating web pages.
+      It defines the structure and building blocks of a webpage, such as paragraphs, headings, images, and links.
+    </p>
+
+    <h2>Steps to Build a Website with HTML</h2>
+    <ol>
+      <li>Pick an HTML Code Editor</li>
+      <li>Plan the Site Layout</li>
+      <li>Write the HTML Code</li>
+      <li>Create Elements in the Layout</li>
+      <li>Add the HTML Content</li>
+      <li>Include Layout CSS</li>
+      <li>Customize Your Site</li>
+      <li>Choose a Hosting Platform and Publish</li>
+    </ol>
+
+    <h2>HTML Basic Examples</h2>
+    <code>
+&lt;!DOCTYPE html&gt;<br>
+&lt;html&gt;<br>
+&lt;body&gt;<br>
+  &lt;h1&gt;My First Heading&lt;/h1&gt;<br>
+  &lt;p&gt;My first paragraph.&lt;/p&gt;<br>
+&lt;/body&gt;<br>
+&lt;/html&gt;
+    </code>
+
+    <h2>HTML Basics</h2>
+    <ul>
+      <li>Tags and elements (<code>&lt;html&gt;, &lt;head&gt;, &lt;body&gt;</code>).</li>
+      <li>Attributes (<code>href</code>, <code>src</code>, <code>alt</code>).</li>
+      <li>Headings (<code>&lt;h1&gt;</code> – <code>&lt;h6&gt;</code>).</li>
+      <li>Paragraphs, line breaks, horizontal rules.</li>
+    </ul>
+
+    <p class="back-home"><a href="index.html">← Back to Home</a></p>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 dacosta. All rights reserved.
+  </footer>
+
+</body>
+</html>
